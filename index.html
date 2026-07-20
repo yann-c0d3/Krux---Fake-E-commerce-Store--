@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Krux - Lojinha E-commerce</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <h1>Krux</h1>
+        <!--Area de pesquisa-->
+        <div class="searchArea">
+            <i id="search=icon" class="fa-solid fa-magnifying-glass"></i>
+            <input type="text" placeholder="Pesquisar produtos..." id="searchBar">
+        </div>
+        <!--Area do usuário-->
+        <div class="userArea">
+            <!--Conta do usuário-->
+            <div class="userAccount">
+                <i id="user-icon" class="fa-regular fa-user"></i>
+                <p class="account-text">Sua conta</p>
+            </div>
+            <!--Lista de favoritos-->
+            <i id="favorites-icon" class="fa-regular fa-heart"></i>
+            <!--Carrinho de compras-->
+            <i id="shop-icon" class="fa-solid fa-cart-arrow-down"></i>
+        </div>
+    </header>
+    <main>
+        <!--Modal do Carrinho-->
+        <section class="cart-modal">
+            <div class="cart-content">
+                <div class="header-modal">
+                    <h2>Seu Carrinho</h2>
+                    <i id="close-cart" style="color: var(--text-main); transform: scale(1.2)" class="fa-solid fa-x"></i>
+                </div>
+                <div class="cart-items">
+
+                </div>
+        </section>
+        <!--Area da média de preço-->
+        <section class="filter-section">
+            <div class="title-section">
+                <h2>Filtros</h2>
+            </div>
+            <details class="category-filter" open>
+                <summary class="category-title">Categoria</summary>
+                <div class="filter-item">
+                    <input type="checkbox" value="groceries" id="checkbox" />
+                    <label>Alimentos</label>
+                </div>
+                <div class="filter-item">
+                    <input type="checkbox" value="fragrances" id="checkbox" />
+                    <label>Perfumes</label>
+                </div>
+                <div class="filter-item">
+                    <input type="checkbox" value="furniture" id="checkbox" />
+                    <label>Móveis</label>
+                </div>
+                <div class="filter-item">
+                    <input type="checkbox" value="beauty" id="checkbox" />
+                    <label>Beleza</label>
+                </div>
+            </details>
+            <details class="price-filter" open>
+                <summary class="price-title">Preço</summary>
+                <section class="prices-items">
+                    <div class="price-filter-item" id="lower50"><label id="l1">Abaixo de R$50</label></div>
+                    <div class="price-filter-item" id="lower100"><label id="l2">Abaixo de R$100</label></div>
+                    <div class="price-filter-item" id="lower200"><label id="l3">Abaixo de R$200</label></div>
+                    <div class="price-filter-item" id="lower1000"><label id="l4">Abaixo de R$1.000</label></div>
+                    <div class="price-filter-item" id="lower3000"><label id="l5">Abaixo de R$3.000</label></div>
+                </section>
+            </details>
+        </section>
+        <!--Area dos cards dos produtos-->
+        <section class="cards-section">
+        </section>
+    </main>
+    <script src="https://kit.fontawesome.com/c746a9979f.js" crossorigin="anonymous"></script>
+    <script src="main.js"></script>
+</body>
+
+</html>
